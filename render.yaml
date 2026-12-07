@@ -1,8 +1,0 @@
-services:
-  - type: web
-    name: nota-preview
-    runtime: static
-    rootDir: prototype
-    buildCommand: npm install && npm run build
-    staticPublishPath: ./dist
-    autoDeploy: true
